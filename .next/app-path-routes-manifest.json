@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/challenge/page": "/challenge",
+  "/dashboards/page": "/dashboards",
+  "/dashboards/prediction/page": "/dashboards/prediction",
+  "/dashboards/production/page": "/dashboards/production",
+  "/dashboards/simulator/page": "/dashboards/simulator",
+  "/learn/page": "/learn",
+  "/page": "/",
+  "/submit/page": "/submit"
+}
